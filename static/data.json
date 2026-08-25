@@ -1,0 +1,49 @@
+{
+  "Music": [
+    {"singerName": "鹿晗","songName": [{"name": "勋章","album": "勋章","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002ZXwUj3RlnVN.jpg?max_age=2592000","songmid": "001vBZtU09AoiB"},{"name": "体会（Nature）","album": "π-volume.1","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002tGMcj2ScmPy.jpg?max_age=2592000","songmid":"0029ONhf4VWtTN"},{"name": "致爱 Your Song","album": "致爱 Your Song","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002hgsbR1NFFdx.jpg?max_age=2592000","songmid":"002IVyIU4093Xr"},{"name": "追梦赤子心","album": "追梦赤子心","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004LZKQx2QFfHp.jpg?max_age=2592000","songmid":"0021SIVy2hJFCT"},{"name": "我们的明天","album": "重返20岁 电影原声带","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000YgAKk1pRwSr.jpg?max_age=2592000","songmid":"000aKw3L1eVeys"}],"Albums": ["勋章","致爱 Your Song"]},
+    {"singerName": "吴青峰","songName": [{"name": "起风了","album": "空","photo": "","songmid": "000BpoSl3AFlj5"},{"name": "望穿","album": "歌手第三季 第13期","photo": "","songmid": "002Xt25G3i5HM9"},{"name": "歌颂者","album": "歌颂者","photo": "","songmid": "004dgN9x2ZdeW8"},{"name": "怪美的","album": "歌手第三季 第14期","photo": "","songmid": "002wquu611s3Kw"}],"Albums": ["怪美的","宝贝儿"]},
+    {"singerName": "陈奕迅","songName": [{"name": "十年","album": "黑白灰","photo": "","songmid": "001OyHbk2MSIi4"},{"name": "红玫瑰","album": "认了吧","photo": "","songmid":"00481cWs2JgWe0"},{"name": "好久不见","album": "认了吧","photo": "","songmid": "003Idtm746YJCM"},{"name": "富士山下","album": "What's Going On…?","photo": "","songmid":"000Hv0Nh0m4ye8"}],"Albums": ["认了吧","rice & shine"]},
+    {"singerName": "薛之谦","songName": [{"name": "演员","album": "绅士","photo": "","songmid": "001Qu4I30eVFYb"},{"name": "刚刚好","album": "初学者","photo": "","songmid": "001TXSYu1Gwuwv"},{"name": "我好像在哪里见过你","album": "初学者","photo": "","songmid": "004VBMk71TdUuR"},{"name": "意外","album": "意外","photo": "","songmid": "004dADLe4ec8RG"},{"name": "丑八怪","album": "意外","photo": "","songmid": "000QwTVo0YHdcP"}],"Albums": ["意外","怪咖"]},
+    {"singerName": "张杰","songName": [{"name": "三生三世","album": "三生三世十里桃花 电视剧原声带","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000011IIJE3XYf9L.jpg?max_age=2592000","songmid":"000hscqh1l8UlG"},{"name": "只要平凡","album": "只要平凡","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000K7srf1rZtOX.jpg?max_age=2592000","songmid":"003HHPxJ4638xA"},{"name": "时间的远方","album": "时间的远方","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001wL3I82BcJs3.jpg?max_age=2592000","songmid":"000btw1z1NPZtB"},{"name": "剑心","album": "古剑奇谭 电视剧原声带","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001FAl9t3CiO9S.jpg?max_age=2592000","songmid":"001ICqTe0z2YCL"},{"name": "夜空中最亮的星","album": "我是歌手第二季 第8期","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004eXiH125yZca.jpg?max_age=2592000","songmid":"0044g6hb1mnYOV"},{"name": "逆战","album": "One Chance新歌","photo": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002gnOZC4T8gXF.jpg?max_age=2592000","songmid":"001RdTuq0aarsS"}],"Albums": ["相约世界","时间的远方","拾"]},
+    {"singerName": "周杰伦","songName": [{"name": "告白气球","album": "周杰伦床边的故事","photo": "","songmid": "003OUlho2HcRHC"},{"name": "晴天","album": "叶惠美","photo": "","songmid": "0039MnYb0qxYhV"},{"name": "稻香","album": "魔杰座","photo": "","songmid": "003aAYrm3GE0Ac"},{"name": "等你下课(with 杨瑞代)","album": "等你下课","photo": "","songmid": "001J5QJL1pRQYB"},{"name": "以父之名","album": "叶惠美","photo": "","songmid": "001n4C3p1yv0FU"}],"Albums": ["我很忙","周杰伦的床边故事","范特西"]},
+    {"singerName": "徐良","songName": [{"name": "后会无期","album": "不良少年","photo": "","songmid": "004gZy7l1GYJ1Q"},{"name": "客官不可以","album": "犯贱","photo": "","songmid": "004Ybm5A1TCxyN"},{"name": "坏女孩","album": "不良少年","photo": "","songmid": "0001oIjs0YFIf7"},{"name": "七秒钟的记忆","album": "北京巷弄","photo": "","songmid": "003T3YJ72TouA2"},{"name": "何慕卿","album": "这！就是原创 第三期","photo": "","songmid": "002fZcYT4B6t5a"}],"Albums": ["犯贱","不良少年"]}
+  ],
+  "Recommend": [
+    {"index": 1,"songName": "你是人间四月天","Number": "38.5万"},
+    {"index": 2,"songName": "只是太爱你","Number": "31.5万"},
+    {"index": 3,"songName": "三妻四妾","Number": "26.7万"},
+    {"index": 4,"songName": "溯","Number": "22.4万"},
+    {"index": 5,"songName": "BETTER NOW","Number": "21.5万"}
+  ],
+  "SongLists": {
+    "Recommend": [
+      {"imgPath": "../../../../../static/Carousel/one.jpg","title": "（ ￣ ▽￣） 翻唱也可以很奈斯呀","number": "60.0万","dissid": 6731674447},
+      {"imgPath": "../../../../../static/Carousel/two.jpg","title": "民谣纪念册 : 春暖花开，思念成海","number": "32.2万","dissid":6929880835},
+      {"imgPath": "../../../../../static/Carousel/three.jpg", "title":"极速跳跃 · Happy Hardcore","number": "3.8万","dissid":6758513415},
+      {"imgPath": "../../../../../static/Carousel/four.jpg","title": "伤感纯音 · 藏于心底的悲伤情绪","number": "9.2万","dissid":6822664797},
+      {"imgPath": "../../../../../static/Carousel/five.jpg","title": "淡雅古风 | 梦醒时分别眷恋","number": "22.9万","dissid":6893441929},
+      {"imgPath": "../../../../../static/Carousel/six.jpg","title": "《创造营2019》歌曲合集","number": "25.5万","dissid":6925036416},
+      {"imgPath": "../../../../../static/Carousel/seven.jpg","title": "看世界万万千，唯有你一人入眼","number": "6.8万","dissid":6928414296},
+      {"imgPath": "../../../../../static/Carousel/eight.jpg","title": "舒缓男声｜享受这既暖又丧的温柔","number": "6.5万","dissid":6938220052},
+      {"imgPath": "../../../../../static/Carousel/nine.jpg","title": "元气日音 : 我愿用脂肪来交换美貌","number": "4.9万","dissid":6907817593},
+      {"imgPath": "../../../../../static/Carousel/ten.jpg","title": "夏日除燥首选 · Tropical House","number": "2.7万","dissid":4221142627}
+    ],
+    "Starting": [
+      {"imgPath": "../../../../static/Startinglist/St_1.jpg","title": "装模作样 《一场遇见爱情的旅行》电视剧人物主题曲","singer": "摩登兄弟","publishTime": "01:30"},
+      {"imgPath": "../../../../static/Startinglist/St_2.jpg","title": "等得到","singer": "许茹芸","publishTime": "04:30"},
+      {"imgPath": "../../../../static/Startinglist/St_3.jpg","title": "Truly","singer": "曾轶可"},
+      {"imgPath": "../../../../static/Startinglist/St_4.jpg","title": "NO GIRL NO CRY","singer": "SILENT SIREN (サイレント・サイレン)","publishTime": "02:36"},
+      {"imgPath": "../../../../static/Startinglist/St_5.jpg","title": "大碗宽面","singer": "吴亦凡","publishTime": "14:20"},
+      {"imgPath": "../../../../static/Startinglist/St_6.jpg","title": "Julien","singer": "Carly Rae Jepsen","publishTime": "09:38"},
+      {"imgPath": "../../../../static/Startinglist/St_7.jpg","title": "小王","singer": "毛不易","publishTime": "11:20"},
+      {"imgPath": "../../../../static/Startinglist/St_8.jpg","title": "暖","singer": "闫泽欢","publishTime": "12:30"},
+      {"imgPath": "../../../../static/Startinglist/St_9.jpg","title": "Contra La Pared","singer": "Sean Paul","publishTime": "01:30"}
+    ]
+  },
+  "Singer": [
+    {"id":1,"name": "张杰","photo": "","photo1":"","fans":"753.4万","introduce": "外文名：Jason 国籍：中国 出生地：四川成都 职业：歌手 代表作品：《这，就是爱》、《勿忘心安》、《我们都一样》、《明天过后》"},
+    {"id":2,"name": "徐良","photo": "","photo1":"","fans":"325.6万","introduce": "外文名：L 国籍：中国出生地：山东青岛职业：歌手、艺人代表作品：《七秒钟的记忆》、《坏女孩》、《客官不可以》简介：徐良，1987年2月8日生于山东省青岛市，中国内地男歌手、音乐人。"},
+    {"id":3,"name": "鹿晗","photo": "","photo1":"","fans":"843.2万","introduce": "国籍：中国 出生地：北京市海淀区 生日：1990年4月20日 职业：歌手、演员 代表作：电影《重返20岁》；专辑《Reloaded》；歌曲《我们的明天》、《甜蜜蜜》、《勋章》 "},
+    {"id":4,"name": "周杰伦","photo": "","photo1":"","fans":"1358万","introduce": "外文名：Jay Chou 国籍：中国 出生地：台湾省新北市 职业：音乐人、制作人、导演、企业家等 代表作品：《龙卷风》、《菊花台》、《青花瓷》、《晴天》"}
+  ]
+}
