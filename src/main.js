@@ -96,7 +96,7 @@ axios.get("../static/data.json")
       },
       // 直接将歌单中所有的歌曲赋值
       EvalSongList(state,lists){
-        state.playListSong = lists;
+        state.playListSong = state.playListSong.concat(lists);
       }
     }
     const actions={
